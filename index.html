@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tyler N. Moore, PLLC — legal services from [Attorney Name].">
+  <title>Tyler N. Moore, PLLC</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #101318;
+      --surface: #191e26;
+      --text: #f3f4f6;
+      --muted: #b7bec9;
+      --accent: #d6b777;
+      --border: #303743;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--accent);
+      overflow-wrap: anywhere;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+      border-radius: 2px;
+    }
+
+    .page {
+      width: min(100% - 2rem, 960px);
+      margin: 0 auto;
+      padding: 3rem 0;
+    }
+
+    header {
+      margin-bottom: 2rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 0.5rem;
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, p {
+      margin-top: 0;
+    }
+
+    h1 {
+      margin-bottom: 0.25rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2rem, 7vw, 3.5rem);
+      line-height: 1.1;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+
+    .card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(220px, 0.8fr);
+      gap: 2rem;
+      align-items: center;
+      padding: clamp(1.25rem, 5vw, 2.5rem);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1rem;
+    }
+
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.6rem;
+    }
+
+    .profile {
+      width: 100%;
+      max-width: 320px;
+      aspect-ratio: 4 / 5;
+      justify-self: end;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      background: #252c36;
+    }
+
+    .contact {
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .contact p {
+      margin-bottom: 0.65rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        padding: 2rem 0;
+      }
+
+      .card {
+        grid-template-columns: 1fr;
+      }
+
+      .profile {
+        max-width: 100%;
+        justify-self: stretch;
+        aspect-ratio: 1 / 1;
+        object-position: center 30%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">Attorney at Law</p>
+      <h1>Tyler N. Moore, PLLC</h1>
+    </header>
+
+    <section class="card" aria-labelledby="about-heading">
+      <div>
+    
+        <div class="contact">
+          <h2>Contact</h2>
+          <p>
+            <strong>Address:</strong><br>
+            PO Box 161<br>
+            Hermitage, TN 37076
+          </p>
+          <p>
+            <strong>Email:</strong>
+            <a href="mailto:contact@tnmoore.com">contact@tnmoore.com</a>
+          </p>
+          <p>
+            <strong>Website:</strong>
+            <a href="https://tnmoore.com">tnmoore.com</a>
+          </p>
+        </div>
+      </div>
+
+      <img
+        class="profile"
+        src="/img/attorney-profile.jpg"
+        alt="Portrait of Tyler N. Moore"
+        width="640"
+        height="800"
+      >
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year">2026</span> Tyler N. Moore, PLLC. All rights reserved.</p>
+    </footer>
+  </main>
+</body>
+</html>
+
+
+
